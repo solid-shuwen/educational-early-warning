@@ -1,11 +1,9 @@
-<PARSED TEXT FOR SHEET: 1 / 1 TABS
-TAB NAME: bootstrap_summary.csv>
-index,comparison,metric,estimate,lower,upper
-0,LR_hybrid_050,overall_recall_diff,-0.0085543199315654,-0.013363941791811,-0.0046335339522241
-1,LR_hybrid_050,min_module_recall_diff,0.0710900473933649,0.0295412621359223,0.0830991689323283
-2,XGB_hybrid_075,overall_recall_diff,-0.012118619903051,-0.0176013440724628,-0.0058917378138359
-3,XGB_hybrid_075,min_module_recall_diff,0.0616113744075829,0.0310808634020618,0.0955044659132336
-4,XGB_vs_module,overall_recall_diff,0.0399201596806387,0.0315355865588805,0.0477480216551486
-5,XGB_vs_module,min_module_recall_diff,0.0,0.0,0.0
-6,XGB_vs_module_education,overall_recall_diff,0.0295124037639007,0.02208340808719,0.0372572618007386
-7,XGB_vs_module_education,min_module_recall_diff,0.0,0.0,0.0
+comparison,metric,estimate,lower,upper
+LR_hybrid_050,overall_recall_diff,-0.00855431993156544,-0.013363941791811055,-0.004633533952224174
+LR_hybrid_050,min_module_recall_diff,0.07109004739336493,0.02954126213592233,0.08309916893232837
+XGB_hybrid_075,overall_recall_diff,-0.012118619903051048,-0.017601344072462884,-0.005891737813835917
+XGB_hybrid_075,min_module_recall_diff,0.061611374407582936,0.031080863402061856,0.09550446591323365
+XGB_vs_module,overall_recall_diff,0.03992015968063872,0.03153558655888055,0.047748021655148645
+XGB_vs_module,min_module_recall_diff,0.0,0.0,0.0
+XGB_vs_module_education,overall_recall_diff,0.02951240376390077,0.022083408087190014,0.03725726180073863
+XGB_vs_module_education,min_module_recall_diff,0.0,0.0,0.0

@@ -1,0 +1,34 @@
+{
+  "rows": 4424,
+  "features": [
+    "Marital status",
+    "Application mode",
+    "Course",
+    "Daytime/evening attendance",
+    "Previous qualification",
+    "Nacionality",
+    "Mother's qualification",
+    "Father's qualification",
+    "Mother's occupation",
+    "Father's occupation",
+    "Displaced",
+    "Educational special needs",
+    "Gender",
+    "International",
+    "Application order",
+    "Previous qualification (grade)",
+    "Admission grade",
+    "Age at enrollment"
+  ],
+  "labels": {
+    "Graduate": 2209,
+    "Dropout": 1421,
+    "Enrolled": 794
+  },
+  "missing": 0,
+  "duplicates": 0,
+  "sha256": "3ef126de5cefff26eb11fbb4237f1a1401cb64b488e2f1d598c23cedeb4c45ae",
+  "normalized_blob": "a340cdcccb85a5dafbaf201580c756b52c23ef3e",
+  "sklearn": "1.8.0",
+  "xgboost": "3.1.3"
+}

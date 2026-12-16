@@ -1,0 +1,9 @@
+{
+  "predict+students+dropout+and+academic+success.zip": {
+    "archive_sha256": "e90e55fd65ec462ae283ebeb2cca409319e3460ed898d8754f62fb35cc83a65d",
+    "data_csv_sha256": "3ef126de5cefff26eb11fbb4237f1a1401cb64b488e2f1d598c23cedeb4c45ae"
+  },
+  "open+university+learning+analytics+dataset.zip": {
+    "archive_sha256": "f2ed1902616c1fe8d2824d872c0b7d2d72be435bf0124d077044fe4be2c6d3e4"
+  }
+}

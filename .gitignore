@@ -1,0 +1,10 @@
+*.zip
+*.pyc
+__pycache__/
+.venv/
+venv/
+.env
+phase*/results/
+*.pkl
+*.joblib
+.DS_Store
