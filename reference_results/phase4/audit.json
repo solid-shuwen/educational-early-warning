@@ -1,0 +1,24 @@
+{
+  "sha256": "f2ed1902616c1fe8d2824d872c0b7d2d72be435bf0124d077044fe4be2c6d3e4",
+  "records": 32593,
+  "unique_students": 28785,
+  "outcomes": {
+    "Pass": 12361,
+    "Withdrawn": 10156,
+    "Fail": 7052,
+    "Distinction": 3024
+  },
+  "imd_missing": 1111,
+  "registration_missing": 45,
+  "registration_after_day0": 234,
+  "unregistered_by_day0": 3097,
+  "main_records": 29252,
+  "main_students": 26158,
+  "main_outcomes": {
+    "Pass": 12258,
+    "Withdrawn": 7014,
+    "Fail": 6972,
+    "Distinction": 3008
+  },
+  "main_withdrawal_missing_date": 91
+}

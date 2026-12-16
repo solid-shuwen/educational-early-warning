@@ -1,0 +1,11 @@
+hashes True True
+labels and fold identity True 1 [4424] 26158 1 True True
+main missing imd 1044
+Portugal max metric error 6.786713413475809e-09 checked 20 max budget error 0 checked 56 allocation max 9.71445146547012e-17 checked 20
+OULAD duplicate selections 0 2925 2691 234
+OULAD duplicate selections 0.5 2925 2675 250
+OULAD max metric error 3.2627839041676765e-09 checked 23 max budget error 0 checked 64 allocation max 6.245004513516506e-17 checked 20
+cohort diagnostic fold 0 2925 1358 0.0
+cohort diagnostic fold 0.5 2925 1298 0.07109004739336493
+cohort diagnostic code_presentation 0 2926 1295 0.0
+cohort diagnostic code_presentation 0.5 2926 1238 0.06635071090047394
